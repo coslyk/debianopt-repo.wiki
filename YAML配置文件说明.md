@@ -6,15 +6,6 @@
 name: wps-office
 ```
 
-### only-arches（可选）
-指定在哪些平台上构建。可选参数为`amd64` `arm64`。
-
-例：
-```
-only_arches:
-  - amd64
-```
-
 ### source.host
 程序代码的托管平台。可选参数为`github` `other`。
 
@@ -46,7 +37,9 @@ source:
 选择`copy`时，将直接复制已经构建好的deb包。
 
 ### source.package_url
-当`source.method`为`other`时需要，指定软件包地址。可使用`##VERSION`字段表示版本号。
+当`source.method`为`copy`时可使用，指定软件包地址。可使用`##VERSION`字段表示版本号。
+
+若`source.host`为`github`，则可省略，构建脚本会自动从Github Release页抓取.deb包的下载地址。
 
 例如 ieaseMusic：
 ```
