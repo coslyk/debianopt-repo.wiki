@@ -4,7 +4,7 @@
 ### Music
  * [cocomusic](https://github.com/xtuJSer/CoCoMusic): QQ Music client for linux built by electron and vue.
  * [feeluown](https://feeluown.readthedocs.io/en/latest/): A user-friendly music player, supporting Netease and Xiami.
- * [iease-music](https://github.com/trazyn/ieaseMusic): 
+ * [iease-music](https://github.com/trazyn/ieaseMusic): Client for Netease Cloud Music.
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
 
 ### Video
