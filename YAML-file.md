@@ -19,12 +19,12 @@ An example [here](https://github.com/coslyk/debianopt-repo/tree/master/recipes/m
 This is useful if the developer already provides a `.deb` file from the Github Release page (e.g. most of the Electron project).
 
 ```YAML
-name: codium                 # Package name, should be the same with the original package name
+name: codium                 # Should be the same with the original package name
 license: MIT                 # Open source license
 
 source:
   host: github               # Download packages from Github
   repo: VSCodium/vscodium    # Repo where the source code is stored
   method: copy               # Copy from Github release pages.
-                             # The building script will search the best matching .deb automatically.
+                             # Our script will search .deb automatically.
 ```
