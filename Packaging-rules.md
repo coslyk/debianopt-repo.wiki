@@ -12,7 +12,7 @@ Or it will break the dependency tree of the official repos.
 
 If you indeed need to do so, consider renaming it (e.g. with suffix `-xxx`) and installing it to another path (e.g. `/opt`).
 
-### 5. Package size are limited to 250MB
+### 5. Package size is limited to 250MB
 It's the limit of Bintray server... T_T
 
 ### 6. To be added...
