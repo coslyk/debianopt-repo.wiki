@@ -4,7 +4,9 @@
 ### Music
  * [cocomusic](https://github.com/xtuJSer/CoCoMusic): QQ Music client for linux built by electron and vue.
  * [feeluown](https://feeluown.readthedocs.io/en/latest/): A user-friendly music player, supporting Netease and Xiami.
+ * [electron-netease-cloud-music]: UNOFFICIAL client for music.163.com. Powered by Electron and Vue.
  * [iease-music](https://github.com/trazyn/ieaseMusic): Client for Netease Cloud Music.
+ * [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop): Music player based on Electron + Vue.
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
 
 ### Video
@@ -14,10 +16,12 @@
  * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io](https://www.draw.io/) - Professional, open source diagramming.
 
 ### Office
+ * [manta](https://github.com/hql287/Manta): Flexible invoicing desktop app with beautiful & customizable templates.
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
 
 ### Programming
  * [codium](https://github.com/VSCodium/vscodium): VS Code without MS branding/telemetry/licensing.
+ * [electron](https://github.com/electron/electron): Build cross-platform desktop apps with JavaScript, HTML, and CSS (Runtime).
 
 ### System management
  * [balena-etcher-electron](https://www.balena.io/etcher/): Flash OS images to SD cards & USB drives, safely and easily.
