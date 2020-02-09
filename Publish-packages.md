@@ -12,7 +12,7 @@ You need to create a new branch which is named with the package name.
 We use Docker to build packages, so you need to set up Docker for the first time:
 
 1. [Install Docker](https://docs.docker.com/install/linux/docker-ce/debian/)
-2. [Add your user to the docker group](https://docs.docker.com/install/linux/linux-postinstall/), so that we can use Docker without `sudo`.
+2. [Add your user to the docker group](https://docs.docker.com/install/linux/linux-postinstall/), so that you can use Docker without `sudo`.
 3. Build Docker image:
 ```shell
 cd debianopt-repo
@@ -21,3 +21,13 @@ docker build -t docker-deb-builder:buster -f docker-deb-builder/Dockerfile-debia
 
 ### 4. Write recipe
 Write your recipe in the `recipes` folder. Write YAML file and if needed, the `debian-template`. See [YAML file](https://github.com/coslyk/debianopt-repo/wiki/YAML-file) for details.
+
+### 5. Build package and test it locally
+Build package with:
+```shell
+./build-deb.sh recipes/your-package-name
+```
+If it is built successfully, you will get a `.deb` package under `recipe/your-package-name`. Install it and test if it is OK.
+
+### 6. Submit Pull Request
+Submit your pull request to us. We will review and merge it. After being merged your package will be automatically published to the DebianOpt Repository!
