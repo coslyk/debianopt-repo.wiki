@@ -28,3 +28,17 @@ source:
   method: copy               # Copy from Github release pages.
                              # Our script will search the best matching .deb file.
 ```
+
+### Example for building packages from 3rd websites
+In this case, you also need to define `get_version` and `source_url` to tell the script how to get the latest version and how to download the source code.
+
+```YAML
+name: wiznote
+license: GPL-3.0
+
+source:
+  host: other
+  get_version: curl -s 'https://www.wiz.cn/as/blogs/macchangelog.html' | sed 's/.*为知笔记 Mac 版 *\([0-9\.]*\).*/\1/g'
+  method: build
+  source_url: https://github.com/WizTeam/WizQTClient/archive/##VERSION.tar.gz
+```
