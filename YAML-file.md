@@ -32,6 +32,8 @@ source:
 ### Example for building packages from 3rd websites
 In this case, you also need to define `get_version` and `source_url` to tell the script how to get the latest version and how to download the source code.
 
+In `source_url`, you can use `##VERSION` to refer to the latest version.
+
 ```YAML
 name: wiznote
 license: GPL-3.0
