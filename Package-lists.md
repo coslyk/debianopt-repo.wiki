@@ -21,12 +21,12 @@
  * [codium](https://github.com/VSCodium/vscodium): VS Code without MS branding/telemetry/licensing.
  * [electron](https://github.com/electron/electron): Build cross-platform desktop apps with JavaScript, HTML, and CSS (Runtime).
 
-### System management
+### System tools
  * [balena-etcher-electron](https://www.balena.io/etcher/): Flash OS images to SD cards & USB drives, safely and easily.
+ * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
 
 ### Text
  * [bookworm](https://github.com/babluboy/bookworm): A simple ebook reader.
 
 ### Video
  * [moonplayer](https://github.com/coslyk/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
- * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
