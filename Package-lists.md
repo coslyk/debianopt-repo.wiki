@@ -1,3 +1,6 @@
+### Graphics
+ * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io](https://www.draw.io/) - Professional, open source diagramming.
+
 ### Internet
  * [motrix](https://motrix.app/): A full-featured download manager.
 
@@ -9,14 +12,9 @@
  * [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop): Music player based on Electron + Vue.
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
 
-### Video
- * [moonplayer](https://github.com/coslyk/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
-
-### Graphics
- * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io](https://www.draw.io/) - Professional, open source diagramming.
-
 ### Office
  * [manta](https://github.com/hql287/Manta): Flexible invoicing desktop app with beautiful & customizable templates.
+ * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
 
 ### Programming
@@ -25,4 +23,10 @@
 
 ### System management
  * [balena-etcher-electron](https://www.balena.io/etcher/): Flash OS images to SD cards & USB drives, safely and easily.
+
+### Text
+ * [bookworm](https://github.com/babluboy/bookworm): A simple ebook reader.
+
+### Video
+ * [moonplayer](https://github.com/coslyk/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
  * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
