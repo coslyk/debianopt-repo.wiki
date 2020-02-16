@@ -3,6 +3,7 @@
 
 ### Internet
  * [motrix](https://motrix.app/): A full-featured download manager.
+ * [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop): Streaming torrent app for Mac, Windows, and Linux.
 
 ### Music
  * [cocomusic](https://github.com/xtuJSer/CoCoMusic): QQ Music client for linux built by electron and vue.
