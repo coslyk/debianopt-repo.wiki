@@ -6,7 +6,7 @@ You need to read the [packaging rules](https://github.com/coslyk/debianopt-repo/
 ### 2. Fork this repo, clone it and create a new branch
 ![](https://camo.githubusercontent.com/af66ed3ad2d9fd159b9f5fdc92ba0a1804cff642/68747470733a2f2f692e696d6775722e636f6d2f4766746846417a2e706e67)
 
-You need to create a new branch which is named with the package name.
+You need to create a new branch which is **named with the package name**.
 
 ### 3. For the first time, set up Docker environment
 We use Docker to build packages, so you need to set up Docker for the first time:
@@ -31,3 +31,6 @@ If it is built successfully, you will get a `.deb` package under `recipe/your-pa
 
 ### 6. Submit Pull Request
 Submit your pull request to us. We will review and merge it. After being merged your package will be automatically published to the DebianOpt Repository!
+
+### 7. Edit the Wiki page
+Feel easy to edit the [package list](https://github.com/coslyk/debianopt-repo/wiki/Package-lists) wiki page and add your package to the list!
