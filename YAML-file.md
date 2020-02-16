@@ -10,13 +10,18 @@ source:
   method: build             # Build packages from source
 ```
 
-In this case, you also need to create a `debian-template` directory. It will be copied to the source directory and renamed to `debian`. Within this directories, all `##VERSION` will be replaced with the latest version and all `##RELEASE` will be replaced with the Debian release (like `buster`).
+You also need to create a `debian-template` directory. It will be copied to the source directory and renamed to `debian`. Within this directories, all `##VERSION` will be replaced with the latest version and all `##RELEASE` will be replaced with the Debian release (like `buster`).
 
-An example [here](https://github.com/coslyk/debianopt-repo/tree/master/recipes/moonplayer).
-
+Some examples for `debian-template`:
+ * [CMake project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/moonplayer)
+ * [Electron project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/webtorrent-desktop)
+ * [Meson project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/notes-up)
+ * [Rust project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/netease-cloud-music-gtk)
 
 ### Example for copying packages from Github
 This is useful if the developer already provides a `.deb` file from the Github Release page (e.g. most of the Electron projects).
+
+This method is not recommended. Only use it if the project is very difficult to build.
 
 ```YAML
 name: codium                 # Should be the same with the original package name
