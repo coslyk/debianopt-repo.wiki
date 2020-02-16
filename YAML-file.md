@@ -14,7 +14,7 @@ You also need to create a `debian-template` directory. It will be copied to the 
 
 Some examples for `debian-template`:
  * [CMake project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/moonplayer)
- * [Electron project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/webtorrent-desktop)
+ * [Electron project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/lx-music-desktop)
  * [Meson project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/notes-up)
  * [Rust project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/netease-cloud-music-gtk)
 
