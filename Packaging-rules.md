@@ -1,5 +1,5 @@
 ### 1. Package only open-source projects
-This is a repo for publishing your awesome open-source projects. We don't accept commercial projects.
+This is a repo for publishing your awesome open-source projects. We don't accept closed-source projects.
 
 ### 2. Build with the dependencies from the official Debian repositories.
 Do not use 3rd dependencies in order to keep the dependencies within this repo clean. (The dependency problem are really troublesome!)
@@ -11,5 +11,7 @@ One software = one package. Do not split a package into something like `abcd` `l
 
 ### 4. Package size is limited to 250MB
 It's the limit of Bintray server... T_T
+
+In general, it's better to make the package as small as possible. (I want to make my Raspberry Pi happy)
 
 ### 5. To be added...
