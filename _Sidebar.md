@@ -1,0 +1,10 @@
+**User manual**
+
+* [How to add this repo](Add-the-repo)
+* [Package list](Package-list)
+
+**Guide for maintainers**
+
+* [How to publish a package](Publish-packages)
+* [Packaging rules](Packaging-rules)
+* [YAML file](YAML-file)
