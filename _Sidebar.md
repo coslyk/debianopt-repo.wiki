@@ -8,3 +8,4 @@
 * [How to publish a package](Publish-packages)
 * [Packaging rules](Packaging-rules)
 * [YAML file](YAML-file)
+* [Multiarch support](Multiarch)
