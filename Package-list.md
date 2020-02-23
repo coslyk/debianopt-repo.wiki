@@ -14,7 +14,6 @@
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
 
 ### Office
- * [manta](https://github.com/hql287/Manta): Flexible invoicing desktop app with beautiful & customizable templates.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
 
