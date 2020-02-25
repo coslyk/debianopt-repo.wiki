@@ -14,7 +14,8 @@
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
 
 ### Office
- * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager
+ * [gridea](https://github.com/getgridea/gridea): A static blog writing client.
+ * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
 
 ### Programming
