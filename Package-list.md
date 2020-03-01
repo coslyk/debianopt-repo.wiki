@@ -1,8 +1,10 @@
 ### Graphics
  * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io](https://www.draw.io/) - Professional, open source diagramming.
+ * [imagine](https://github.com/meowtec/Imagine): PNG/JPEG optimization app for macOS, Windows and Linux.
 
 ### Internet
  * [motrix](https://motrix.app/): A full-featured download manager.
+ * [picgo](https://github.com/Molunerfinn/PicGo): A simple & beautiful tool for pictures uploading.
  * [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop): Streaming torrent app for Mac, Windows, and Linux.
 
 ### Music
