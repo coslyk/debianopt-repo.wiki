@@ -24,12 +24,13 @@
  * [codium](https://github.com/VSCodium/vscodium): VS Code without MS branding/telemetry/licensing.
  * [electron](https://github.com/electron/electron): Build cross-platform desktop apps with JavaScript, HTML, and CSS (Runtime).
 
+### Reader
+ * [bookworm](https://github.com/babluboy/bookworm): A simple ebook reader.
+ * [foliate](https://johnfactotum.github.io/foliate/): A simple and modern GTK eBook reader.
+
 ### System tools
  * [balena-etcher-electron](https://www.balena.io/etcher/): Flash OS images to SD cards & USB drives, safely and easily.
  * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
-
-### Text
- * [bookworm](https://github.com/babluboy/bookworm): A simple ebook reader.
 
 ### Video
  * [lossless-cut](https://github.com/mifi/lossless-cut): Save space by quickly and losslessly trimming video and audio files.
