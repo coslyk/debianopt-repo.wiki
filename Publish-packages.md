@@ -33,4 +33,4 @@ If it is built successfully, you will get a `.deb` package under `recipe/your-pa
 Submit your pull request to us. We will review and merge it. After being merged your package will be automatically published to the DebianOpt Repository!
 
 ### 7. Edit the Wiki page
-Feel easy to edit the [package list](https://github.com/coslyk/debianopt-repo/wiki/Package-lists) wiki page and add your package to the list!
+Feel easy to edit the [package list](https://github.com/coslyk/debianopt-repo/wiki/Package-list) wiki page and add your package to the list!
