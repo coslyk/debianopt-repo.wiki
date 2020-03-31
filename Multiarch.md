@@ -32,4 +32,4 @@ only_arches:
 ## Known issues (Pull request welcome!)
 1. Rust projects are not supported.
 1. Electron apps are only supported under `amd64` `i386` `arm64` and `armhf`.
-1. `npm install` may fail if there are native node modules with pre-compiled binaries.
+1. `npm install` may fail when compiling native node modules. (Yarn is OK)
