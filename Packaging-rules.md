@@ -9,7 +9,7 @@ An exception is that it is allowed for the election projects to have the depende
 ### 3. Pack as a single package
 One software = one package. Do not split a package into something like `abcd` `libabcd1` `libabcd-dev` and so on. Reason is the same above :)
 
-### 4. Do not pack the packages which are already exists in Debian's official repository
+### 4. Do not pack the packages which exist already in Debian's official repository
 Avoid breaking the dependency structure in the official repository. Backporting packages is the official backport repository's job :)
 
 ### 5. Package size is limited to 250MB
