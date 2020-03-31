@@ -14,7 +14,8 @@ You also need to create a `debian-template` directory. It will be copied to the 
 
 Some examples for `debian-template`:
  * [CMake project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/moonplayer)
- * [Electron project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/lx-music-desktop)
+ * [Electron project (with npm)](https://github.com/coslyk/debianopt-repo/tree/master/recipes/lx-music-desktop)
+ * [Electron project (with yarn and native node modules)](https://github.com/coslyk/debianopt-repo/tree/master/recipes/marktext)
  * [Meson project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/notes-up)
  * [Rust project](https://github.com/coslyk/debianopt-repo/tree/master/recipes/netease-cloud-music-gtk)
 
@@ -31,7 +32,7 @@ source:
   host: github               # Download packages from Github
   repo: VSCodium/vscodium    # Repo where the source code is stored
   method: copy               # Copy from Github release pages.
-                             # Our script will search the best matching .deb file.
+                             # The script will search the best matching .deb file.
 ```
 
 ### Example for building packages from 3rd websites
