@@ -17,6 +17,7 @@
 
 ### Office
  * [gridea](https://github.com/getgridea/gridea): A static blog writing client.
+ * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
 
