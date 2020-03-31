@@ -12,9 +12,9 @@ One software = one package. Do not split a package into something like `abcd` `l
 ### 4. Do not pack the packages which are already exists in Debian's official repository
 Avoid breaking the dependency structure in the official repository. Backporting packages is the official backport repository's job :)
 
-### 4. Package size is limited to 250MB
+### 5. Package size is limited to 250MB
 It's the limit of Bintray server... T_T
 
 In general, it's better to make the package as small as possible. (I want to make my Raspberry Pi happy)
 
-### 5. To be added...
+### 6. To be added...
