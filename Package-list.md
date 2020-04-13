@@ -33,6 +33,9 @@
  * [balena-etcher-electron](https://www.balena.io/etcher/): Flash OS images to SD cards & USB drives, safely and easily.
  * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
 
+### Utils
+ * [winetricks-zh](https://github.com/hillwoodroc/winetricks-zh): A windows applications setup wizard for Chinese wine users.
+
 ### Video
  * [lossless-cut](https://github.com/mifi/lossless-cut): Save space by quickly and losslessly trimming video and audio files.
  * [moonplayer](https://github.com/coslyk/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
