@@ -2,6 +2,7 @@
 
 * [How to add this repo](Add-the-repo)
 * [Package list](Package-list)
+* [Mirrors and Proxies](Mirrors-and-Proxies)
 
 **Guide for maintainers**
 
