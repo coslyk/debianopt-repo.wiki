@@ -2,4 +2,4 @@ You can use mirrors or proxies to speed up your access to the repository server.
 
 # Proxies
 ### China
- * USTC: http://bintray.proxy.ustclug.org/debianopt/debianopt
+ * USTC: https://bintray.proxy.ustclug.org/debianopt/debianopt
