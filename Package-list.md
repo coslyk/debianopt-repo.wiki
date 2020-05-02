@@ -1,6 +1,7 @@
 ### Graphics
  * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io](https://www.draw.io/) - Professional, open source diagramming.
  * [imagine](https://github.com/meowtec/Imagine): PNG/JPEG optimization app for macOS, Windows and Linux.
+ * [qimgv](https://github.com/easymodo/qimgv): Qt5 image viewer with optional video support.
 
 ### Internet
  * [motrix](https://motrix.app/): A full-featured download manager.
@@ -19,6 +20,7 @@
  * [gridea](https://github.com/getgridea/gridea): A static blog writing client.
  * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
+ * [vnote](https://tamlok.gitee.io/vnote): A note-taking application that knows programmers and Markdown better.
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
 
 ### Programming
