@@ -13,6 +13,7 @@
  * [feeluown](https://feeluown.readthedocs.io/en/latest/): A user-friendly music player, supporting Netease and Xiami.
  * [electron-netease-cloud-music](https://github.com/Rocket1184/electron-netease-cloud-music): UNOFFICIAL client for music.163.com.
  * [iease-music](https://github.com/trazyn/ieaseMusic): Client for Netease Cloud Music.
+ * [listen1](http://listen1.github.io/listen1/): One for all free music in China.
  * [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop): Music player based on Electron + Vue.
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
 
