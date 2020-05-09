@@ -27,6 +27,7 @@
 ### Programming
  * [codium](https://github.com/VSCodium/vscodium): VS Code without MS branding/telemetry/licensing.
  * [electron](https://github.com/electron/electron): Build cross-platform desktop apps with JavaScript, HTML, and CSS (Runtime).
+ * [textadept](https://foicica.com/textadept/): A fast, minimalist, and remarkably extensible cross-platform text editor.
  * [wxformbuilder](https://github.com/wxFormBuilder/wxFormBuilder): RAD tool for wxWidgets GUI design.
 
 ### Reader
