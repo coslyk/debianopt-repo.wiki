@@ -40,6 +40,7 @@
  * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
 
 ### Utils
+ * [albert](https://github.com/albertlauncher/albert): A fast and flexible keyboard launcher.
  * [winetricks-zh](https://github.com/hillwoodroc/winetricks-zh): A windows applications setup wizard for Chinese wine users.
 
 ### Video
