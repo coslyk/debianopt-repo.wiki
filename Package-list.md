@@ -1,5 +1,6 @@
 ### Graphics
- * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io](https://www.draw.io/) - Professional, open source diagramming.
+ * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io]
+ * [drawing](https://maoschanz.github.io/drawing/): A drawing application for the GNOME desktop.
  * [imagine](https://github.com/meowtec/Imagine): PNG/JPEG optimization app for macOS, Windows and Linux.
  * [qimgv](https://github.com/easymodo/qimgv): Qt5 image viewer with optional video support.
 
