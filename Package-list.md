@@ -19,6 +19,7 @@
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
 
 ### Office
+ * [go-for-it](https://github.com/mank319/Go-For-It): A stylish to-do list with built-in productivity timer.
  * [gridea](https://github.com/getgridea/gridea): A static blog writing client.
  * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
