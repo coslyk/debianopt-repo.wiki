@@ -2,14 +2,14 @@
 This is a repo for publishing your awesome open-source projects. We don't accept closed-source projects.
 
 ### 2. Build with the dependencies from the official Debian repositories.
-Do not use 3rd dependencies in order to keep the dependencies within this repo clean. (The dependency problem are really troublesome!)
+Do not use 3rd dependencies in order to keep the dependencies within this repo clean.
 
 An exception is that it is allowed for the election projects to have the dependency on `electron` package if they need an electron runtime.
 
 ### 3. Pack as a single package
-One software = one package. Do not split a package into something like `abcd` `libabcd1` `libabcd-dev` and so on. Reason is the same above :)
+One software = one package. Do not split a package into something like `abcd` `libabcd1` `libabcd-dev` and so on.
 
-### 4. Do not pack the packages which exist already in Debian's official repository
+### 4. Do not pack the packages which already exist in Debian's official repository
 To avoid breaking the dependency structure in the official repository. Backporting packages is the official backport repository's job :)
 
 ### 5. Package size is limited to 250MB
