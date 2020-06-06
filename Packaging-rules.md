@@ -1,20 +1,15 @@
-### 1. Package only open-source projects
+### 1. Only open-source projects
 This is a repo for publishing your awesome open-source projects. We don't accept closed-source projects.
 
-### 2. Build with the dependencies from the official Debian repositories.
-Do not use 3rd dependencies in order to keep the dependencies within this repo clean.
+### 2. Dependencies should only come from the official Debian repositories.
+No 3rd dependencies are allowed so that the dependency tree of the official repo won't be broken.
 
 An exception is that it is allowed for the election projects to have the dependency on `electron` package if they need an electron runtime.
 
-### 3. Pack as a single package
-One software = one package. Do not split a package into something like `abcd` `libabcd1` `libabcd-dev` and so on.
+### 3. Packages which already exist in Debian's official repository will not be added
+In order to avoid breaking the dependency tree in the official repository. If you are looking for a newer version, you should use the official [Debian Backports](https://backports.debian.org/) repo.
 
-### 4. Do not pack the packages which already exist in Debian's official repository
-To avoid breaking the dependency structure in the official repository. Backporting packages is the official backport repository's job :)
+If a package has the same name as one in the official repo, it should be renamed and installed in a different path like `/opt`.
 
-### 5. Package size is limited to 250MB
-It's the limit of Bintray server... T_T
-
-In general, it's better to make the package as small as possible. (I want to make my Raspberry Pi happy)
-
-### 6. To be added...
+### 4. Pack as a single package
+One software = one package. Do not split a package into something like `abcd` `libabcd1` `libabcd-dev` and so on in order to make it easier to maintain.
