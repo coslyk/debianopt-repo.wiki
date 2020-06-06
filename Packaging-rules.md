@@ -1,7 +1,7 @@
 ### 1. Only open-source projects
 This is a repo for publishing your awesome open-source projects. We don't accept closed-source projects.
 
-### 2. Dependencies should only come from the official Debian repositories.
+### 2. Dependencies should only come from the official Debian repositories
 No 3rd dependencies are allowed so that the dependency tree of the official repo won't be broken.
 
 An exception is that it is allowed for the election projects to have the dependency on `electron` package if they need an electron runtime.
