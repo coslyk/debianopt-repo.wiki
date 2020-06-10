@@ -1,3 +1,16 @@
+### Development
+ * [codium](https://github.com/VSCodium/vscodium): VS Code without MS branding/telemetry/licensing.
+ * [electron](https://github.com/electron/electron): Build cross-platform desktop apps with JavaScript, HTML, and CSS (Runtime).
+ * [netron](https://github.com/lutzroeder/netron): Visualizer for neural network, deep learning and machine learning models.
+ * [textadept](https://foicica.com/textadept/): A fast, minimalist, and remarkably extensible cross-platform text editor.
+ * [wxformbuilder](https://github.com/wxFormBuilder/wxFormBuilder): RAD tool for wxWidgets GUI design.
+
+### Education
+ * [copytranslator](https://copytranslator.github.io/): Foreign language reading and translation assistant based on copy and translate.
+
+### Games
+ * [hmcl](https://hmcl.huangyuhui.net/): A Minecraft Launcher which is multi-functional, cross-platform and popular.
+
 ### Graphics
  * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io]
  * [drawing](https://maoschanz.github.io/drawing/): A drawing application for the GNOME desktop.
@@ -26,12 +39,6 @@
  * [trelby](https://www.trelby.org/): The free, multiplatform, feature-rich screenwriting program.
  * [vnote](https://tamlok.gitee.io/vnote): A note-taking application that knows programmers and Markdown better.
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
-
-### Programming
- * [codium](https://github.com/VSCodium/vscodium): VS Code without MS branding/telemetry/licensing.
- * [electron](https://github.com/electron/electron): Build cross-platform desktop apps with JavaScript, HTML, and CSS (Runtime).
- * [textadept](https://foicica.com/textadept/): A fast, minimalist, and remarkably extensible cross-platform text editor.
- * [wxformbuilder](https://github.com/wxFormBuilder/wxFormBuilder): RAD tool for wxWidgets GUI design.
 
 ### Reader
  * [bookworm](https://github.com/babluboy/bookworm): A simple ebook reader.
