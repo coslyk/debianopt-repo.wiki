@@ -20,7 +20,9 @@
 ### Internet
  * [motrix](https://motrix.app/): A full-featured download manager.
  * [picgo](https://github.com/Molunerfinn/PicGo): A simple & beautiful tool for pictures uploading.
+ * [vocal](https://github.com/needle-and-thread/vocal): A powerful, beautiful, and simple podcast client for the modern free desktop.
  * [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop): Streaming torrent app for Mac, Windows, and Linux.
+ * [zy-player](http://zyplayer.fun/): Watch Internet videos in one place.
 
 ### Music
  * [cocomusic](https://github.com/xtuJSer/CoCoMusic): QQ Music client for linux built by electron and vue.
@@ -55,3 +57,5 @@
 ### Video
  * [lossless-cut](https://github.com/mifi/lossless-cut): Save space by quickly and losslessly trimming video and audio files.
  * [moonplayer](https://github.com/coslyk/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
+ * [mystiq](https://mystiqapp.com/): Qt5/C++ FFmpeg Media Converter.
+ * [mystiq](Qt5/C++ FFmpeg Media Converter 
