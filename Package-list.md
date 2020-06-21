@@ -20,6 +20,7 @@
 ### Internet
  * [motrix](https://motrix.app/): A full-featured download manager.
  * [picgo](https://github.com/Molunerfinn/PicGo): A simple & beautiful tool for pictures uploading.
+ * [qv2ray](https://qv2ray.github.io/): A cross-platform v2ray graphical frontend written in Qt.
  * [vocal](https://github.com/needle-and-thread/vocal): A powerful, beautiful, and simple podcast client for the modern free desktop.
  * [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop): Streaming torrent app for Mac, Windows, and Linux.
  * [zy-player](http://zyplayer.fun/): Watch Internet videos in one place.
@@ -32,6 +33,7 @@
  * [listen1](http://listen1.github.io/listen1/): One for all free music in China.
  * [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop): Music player based on Electron + Vue.
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
+ * [petal](https://ilime.github.io/Petal/): Douban.FM Client With Extra.
 
 ### Office
  * [go-for-it](https://github.com/mank319/Go-For-It): A stylish to-do list with built-in productivity timer.
