@@ -40,6 +40,7 @@
  * [gridea](https://github.com/getgridea/gridea): A static blog writing client.
  * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
+ * [quilter](https://github.com/lainsce/quilter): A lightweight markdown editor. Focus on your writing.
  * [trelby](https://www.trelby.org/): The free, multiplatform, feature-rich screenwriting program.
  * [vnote](https://tamlok.gitee.io/vnote): A note-taking application that knows programmers and Markdown better.
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
