@@ -28,6 +28,7 @@
 ### Music
  * [cocomusic](https://github.com/xtuJSer/CoCoMusic): QQ Music client for linux built by electron and vue.
  * [feeluown](https://feeluown.readthedocs.io/en/latest/): A user-friendly music player, supporting Netease and Xiami.
+ * [flacon](https://flacon.github.io/): An open source audio file encoder.
  * [electron-netease-cloud-music](https://github.com/Rocket1184/electron-netease-cloud-music): UNOFFICIAL client for music.163.com.
  * [iease-music](https://github.com/trazyn/ieaseMusic): Client for Netease Cloud Music.
  * [listen1](http://listen1.github.io/listen1/): One for all free music in China.
@@ -41,6 +42,7 @@
  * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
  * [quilter](https://github.com/lainsce/quilter): A lightweight markdown editor. Focus on your writing.
+ * [setzer](https://www.cvfosammmm.org/setzer/): Write LaTeX documents with an easy to use yet full-featured editor.
  * [trelby](https://www.trelby.org/): The free, multiplatform, feature-rich screenwriting program.
  * [vnote](https://tamlok.gitee.io/vnote): A note-taking application that knows programmers and Markdown better.
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
