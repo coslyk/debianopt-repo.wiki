@@ -16,7 +16,7 @@ We use Docker to build packages, so you need to set up Docker for the first time
 3. Build Docker image:
 ```shell
 cd debianopt-repo
-docker build -t docker-deb-builder:buster-amd64 -f docker-deb-builder/Dockerfile-debian-buster .
+docker build -t docker-deb-builder:buster-amd64 -f docker-deb-builder/Dockerfile-debian-buster-amd64 .
 ```
 
 ### 4. Write recipe
