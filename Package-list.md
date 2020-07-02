@@ -37,6 +37,7 @@
  * [petal](https://ilime.github.io/Petal/): Douban.FM Client With Extra.
 
 ### Office
+ * [apostrophe](https://somas.pages.gitlab.gnome.org/apostrophe/): A clean and intuitive Markdown editor.
  * [go-for-it](https://github.com/mank319/Go-For-It): A stylish to-do list with built-in productivity timer.
  * [gridea](https://github.com/getgridea/gridea): A static blog writing client.
  * [marktext](https://marktext.app/): A simple and elegant markdown editor.
@@ -54,6 +55,7 @@
 ### System tools
  * [balena-etcher-electron](https://www.balena.io/etcher/): Flash OS images to SD cards & USB drives, safely and easily.
  * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
+ * [woeusb](https://github.com/slacka/WoeUSB): A simple tool that enable you to create your own usb stick windows installer from an iso image or a real DVD.
 
 ### Utils
  * [albert](https://github.com/albertlauncher/albert): A fast and flexible keyboard launcher.
