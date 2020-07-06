@@ -9,6 +9,7 @@
  * [copytranslator](https://copytranslator.github.io/): Foreign language reading and translation assistant based on copy and translate.
 
 ### Games
+ * [gamehub](https://tkashkin.tk/projects/gamehub): view, download, install, run and uninstall games from Steam, GOG, Humble Bundle and so on.
  * [hmcl](https://hmcl.huangyuhui.net/): A Minecraft Launcher which is multi-functional, cross-platform and popular.
 
 ### Graphics
