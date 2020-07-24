@@ -9,8 +9,10 @@
  * [copytranslator](https://copytranslator.github.io/): Foreign language reading and translation assistant based on copy and translate.
 
 ### Games
+ * [chiaki](https://github.com/thestr4ng3r/chiaki): Free and Open Source PS4 Remote Play Client
  * [gamehub](https://tkashkin.tk/projects/gamehub): view, download, install, run and uninstall games from Steam, GOG, Humble Bundle and so on.
  * [hmcl](https://hmcl.huangyuhui.net/): A Minecraft Launcher which is multi-functional, cross-platform and popular.
+ * [sdlpal](https://sdlpal.github.io/sdlpal): SDL-based reimplementation of the classic Chinese-language RPG "Xiān jiàn Qí Xiá Zhuàn" (also known as PAL).
 
 ### Graphics
  * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io]
