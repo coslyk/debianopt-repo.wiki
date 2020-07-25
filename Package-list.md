@@ -29,6 +29,7 @@
  * [zy-player](http://zyplayer.fun/): Watch Internet videos in one place.
 
 ### Music
+ * [chord](https://github.com/PeterDing/chord): A Modern Music Player supporting multiple music websites.
  * [cocomusic](https://github.com/xtuJSer/CoCoMusic): QQ Music client for linux built by electron and vue.
  * [feeluown](https://feeluown.readthedocs.io/en/latest/): A user-friendly music player, supporting Netease and Xiami.
  * [flacon](https://flacon.github.io/): An open source audio file encoder.
