@@ -46,12 +46,14 @@
  * [gridea](https://github.com/getgridea/gridea): A static blog writing client.
  * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
+ * [qOwnNotes](https://www.qownnotes.org/): A plain-text file notepad and todo-list manager with markdown support and Nextcloud / ownCloud integration. 
  * [quilter](https://github.com/lainsce/quilter): A lightweight markdown editor. Focus on your writing.
  * [setzer](https://www.cvfosammmm.org/setzer/): Write LaTeX documents with an easy to use yet full-featured editor.
  * [simplenote](https://simplenote.com/): A Simplenote React client packaged in Electron.
  * [trelby](https://www.trelby.org/): The free, multiplatform, feature-rich screenwriting program.
  * [vnote](https://tamlok.gitee.io/vnote): A note-taking application that knows programmers and Markdown better.
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
+ * [xournalpp](https://xournalpp.github.io/): Xournal++ is a handwriting notetaking software with PDF annotation support.
 
 ### Reader
  * [bookworm](https://github.com/babluboy/bookworm): A simple ebook reader.
@@ -66,6 +68,7 @@
  * [albert](https://github.com/albertlauncher/albert): A fast and flexible keyboard launcher.
  * [bingle](https://coslyk.github.io/bingle/): A simple wallpaper downloader that can download images from Bing etc.
  * [fondo](https://github.com/calo001/fondo): Wallpaper App for Linux.
+ * [komorebi](https://github.com/Komorebi-Fork/komorebi): Animated Wallpapers for Linux.
  * [winetricks-zh](https://github.com/hillwoodroc/winetricks-zh): A windows applications setup wizard for Chinese wine users.
 
 ### Video
