@@ -46,7 +46,7 @@
  * [gridea](https://github.com/getgridea/gridea): A static blog writing client.
  * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
- * [qOwnNotes](https://www.qownnotes.org/): A plain-text file notepad and todo-list manager with markdown support and Nextcloud / ownCloud integration. 
+ * [qownnotes](https://www.qownnotes.org/): A plain-text file notepad and todo-list manager with markdown support and Nextcloud / ownCloud integration. 
  * [quilter](https://github.com/lainsce/quilter): A lightweight markdown editor. Focus on your writing.
  * [setzer](https://www.cvfosammmm.org/setzer/): Write LaTeX documents with an easy to use yet full-featured editor.
  * [simplenote](https://simplenote.com/): A Simplenote React client packaged in Electron.
