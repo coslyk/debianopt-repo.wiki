@@ -66,12 +66,12 @@
 
 ### Utils
  * [albert](https://github.com/albertlauncher/albert): A fast and flexible keyboard launcher.
- * [bingle](https://coslyk.github.io/bingle/): A simple wallpaper downloader that can download images from Bing etc.
+ * [bingle](https://coslyk.github.io/bingle): A simple wallpaper downloader that can download images from Bing etc.
  * [fondo](https://github.com/calo001/fondo): Wallpaper App for Linux.
  * [komorebi](https://github.com/Komorebi-Fork/komorebi): Animated Wallpapers for Linux.
  * [winetricks-zh](https://github.com/hillwoodroc/winetricks-zh): A windows applications setup wizard for Chinese wine users.
 
 ### Video
  * [lossless-cut](https://github.com/mifi/lossless-cut): Save space by quickly and losslessly trimming video and audio files.
- * [moonplayer](https://github.com/coslyk/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
+ * [moonplayer](https://coslyk.github.io/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
  * [mystiq](https://mystiqapp.com/): Qt5/C++ FFmpeg Media Converter.
