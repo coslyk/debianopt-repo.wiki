@@ -72,6 +72,7 @@
  * [winetricks-zh](https://github.com/hillwoodroc/winetricks-zh): A windows applications setup wizard for Chinese wine users.
 
 ### Video
+ * [ciano](https://robertsanseries.github.io/ciano): A multimedia converter for all the format you need.
  * [lossless-cut](https://github.com/mifi/lossless-cut): Save space by quickly and losslessly trimming video and audio files.
  * [moonplayer](https://coslyk.github.io/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
  * [mystiq](https://mystiqapp.com/): Qt5/C++ FFmpeg Media Converter.
