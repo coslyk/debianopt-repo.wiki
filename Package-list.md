@@ -15,12 +15,15 @@
  * [sdlpal](https://sdlpal.github.io/sdlpal): SDL-based reimplementation of the classic Chinese-language RPG "Xiān jiàn Qí Xiá Zhuàn" (also known as PAL).
 
 ### Graphics
+ * [akira](https://github.com/akiraux/Akira): Native Linux App for UI and UX Design.
+ * [colorpicker](https://github.com/RonnyDo/ColorPicker): A color picker.
  * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io]
  * [drawing](https://maoschanz.github.io/drawing/): A drawing application for the GNOME desktop.
  * [imagine](https://github.com/meowtec/Imagine): PNG/JPEG optimization app for macOS, Windows and Linux.
  * [qimgv](https://github.com/easymodo/qimgv): Qt5 image viewer with optional video support.
 
 ### Internet
+ * [easyssh](https://github.com/muriloventuroso/easyssh): The SSH connection manager to make your life easier.
  * [motrix](https://motrix.app/): A full-featured download manager.
  * [picgo](https://github.com/Molunerfinn/PicGo): A simple & beautiful tool for pictures uploading.
  * [qv2ray](https://qv2ray.github.io/): A cross-platform v2ray graphical frontend written in Qt.
@@ -60,12 +63,14 @@
  * [foliate](https://johnfactotum.github.io/foliate/): A simple and modern GTK eBook reader.
 
 ### System tools
+ * [appeditor](https://github.com/donadigo/appeditor): Edit application entries in the application menu.
  * [balena-etcher-electron](https://www.balena.io/etcher/): Flash OS images to SD cards & USB drives, safely and easily.
  * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
  * [woeusb](https://github.com/slacka/WoeUSB): A simple tool that enable you to create your own usb stick windows installer from an iso image or a real DVD.
 
 ### Utils
  * [albert](https://github.com/albertlauncher/albert): A fast and flexible keyboard launcher.
+ * [alohomora](https://github.com/z0o0p/alohomora): An easy-to-use password manager.
  * [bingle](https://coslyk.github.io/bingle): A simple wallpaper downloader that can download images from Bing etc.
  * [fondo](https://github.com/calo001/fondo): Wallpaper App for Linux.
  * [komorebi](https://github.com/Komorebi-Fork/komorebi): Animated Wallpapers for Linux.
