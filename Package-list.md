@@ -8,6 +8,9 @@
 ### Education
  * [copytranslator](https://copytranslator.github.io/): Foreign language reading and translation assistant based on copy and translate.
 
+### Finance
+ * [envelope](https://github.com/cjfloss/envelope): Personal budget manager.
+
 ### Games
  * [chiaki](https://github.com/thestr4ng3r/chiaki): Free and Open Source PS4 Remote Play Client
  * [gamehub](https://tkashkin.tk/projects/gamehub): view, download, install, run and uninstall games from Steam, GOG, Humble Bundle and so on.
@@ -19,6 +22,7 @@
  * [colorpicker](https://github.com/RonnyDo/ColorPicker): A color picker.
  * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io]
  * [drawing](https://maoschanz.github.io/drawing/): A drawing application for the GNOME desktop.
+ * [image-optimizer](https://github.com/GijsGoudzwaard/Image-Optimizer): Simple lossless image optimizer.
  * [imagine](https://github.com/meowtec/Imagine): PNG/JPEG optimization app for macOS, Windows and Linux.
  * [qimgv](https://github.com/easymodo/qimgv): Qt5 image viewer with optional video support.
 
@@ -37,9 +41,11 @@
  * [feeluown](https://feeluown.readthedocs.io/en/latest/): A user-friendly music player, supporting Netease and Xiami.
  * [flacon](https://flacon.github.io/): An open source audio file encoder.
  * [electron-netease-cloud-music](https://github.com/Rocket1184/electron-netease-cloud-music): UNOFFICIAL client for music.163.com.
+ * [givemelyrics](https://github.com/muriloventuroso/givemelyrics): See the lyrics of the song that is playing, from any application.
  * [iease-music](https://github.com/trazyn/ieaseMusic): Client for Netease Cloud Music.
  * [listen1](http://listen1.github.io/listen1/): One for all free music in China.
  * [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop): Music player based on Electron + Vue.
+ * [melody](http://anufrij.org/melody/): Music Player and Manager for local Music Files.
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
  * [petal](https://ilime.github.io/Petal/): Douban.FM Client With Extra.
 
@@ -61,10 +67,12 @@
 ### Reader
  * [bookworm](https://github.com/babluboy/bookworm): A simple ebook reader.
  * [foliate](https://johnfactotum.github.io/foliate/): A simple and modern GTK eBook reader.
+ * [lector](https://github.com/BasioMeusPuga/Lector): Qt based ebook reader.
 
 ### System tools
  * [appeditor](https://github.com/donadigo/appeditor): Edit application entries in the application menu.
  * [balena-etcher-electron](https://www.balena.io/etcher/): Flash OS images to SD cards & USB drives, safely and easily.
+ * [eddy](https://github.com/donadigo/eddy): A debian package installer.
  * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
  * [woeusb](https://github.com/slacka/WoeUSB): A simple tool that enable you to create your own usb stick windows installer from an iso image or a real DVD.
 
