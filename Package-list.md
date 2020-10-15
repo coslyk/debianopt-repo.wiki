@@ -89,3 +89,4 @@
  * [lossless-cut](https://github.com/mifi/lossless-cut): Save space by quickly and losslessly trimming video and audio files.
  * [moonplayer](https://coslyk.github.io/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
  * [mystiq](https://mystiqapp.com/): Qt5/C++ FFmpeg Media Converter.
+ * [video-splitter](https://coslyk.github.io/videosplitter.html): Split your videos losslessly and conveniently.
