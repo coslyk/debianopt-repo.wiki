@@ -73,6 +73,7 @@
  * [appeditor](https://github.com/donadigo/appeditor): Edit application entries in the application menu.
  * [balena-etcher-electron](https://www.balena.io/etcher/): Flash OS images to SD cards & USB drives, safely and easily.
  * [eddy](https://github.com/donadigo/eddy): A debian package installer.
+ * [imageburner](https://github.com/artemanufrij/imageburner): A simple image burner inspired by Etcher's UI.
  * [stacer](https://oguzhaninan.github.io/Stacer-Web/): Linux System Optimizer and Monitoring.
  * [woeusb](https://github.com/slacka/WoeUSB): A simple tool that enable you to create your own usb stick windows installer from an iso image or a real DVD.
 
@@ -86,7 +87,8 @@
 
 ### Video
  * [ciano](https://robertsanseries.github.io/ciano): A multimedia converter for all the format you need.
+ * [gifup](https://github.com/bharatkalluri/gifup): Create GIFs from video files.
  * [lossless-cut](https://github.com/mifi/lossless-cut): Save space by quickly and losslessly trimming video and audio files.
  * [moonplayer](https://coslyk.github.io/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
  * [mystiq](https://mystiqapp.com/): Qt5/C++ FFmpeg Media Converter.
- * [video-splitter](https://coslyk.github.io/videosplitter.html): Split your videos losslessly and conveniently.
+ * [vidbox](https://coslyk.github.io/vidbox.html): a tiny video toolbox that allows you to split, merge videos and so on.
