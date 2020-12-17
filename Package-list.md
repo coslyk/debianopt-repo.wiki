@@ -23,7 +23,6 @@
  * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io]
  * [drawing](https://maoschanz.github.io/drawing/): A drawing application for the GNOME desktop.
  * [image-optimizer](https://github.com/GijsGoudzwaard/Image-Optimizer): Simple lossless image optimizer.
- * [imagine](https://github.com/meowtec/Imagine): PNG/JPEG optimization app for macOS, Windows and Linux.
  * [qimgv](https://github.com/easymodo/qimgv): Qt5 image viewer with optional video support.
 
 ### Internet
@@ -68,6 +67,9 @@
  * [bookworm](https://github.com/babluboy/bookworm): A simple ebook reader.
  * [foliate](https://johnfactotum.github.io/foliate/): A simple and modern GTK eBook reader.
  * [lector](https://github.com/BasioMeusPuga/Lector): Qt based ebook reader.
+
+### Science
+ * [nasc](http://parnold-x.github.io/nasc/): Do maths like a normal person.
 
 ### System tools
  * [appeditor](https://github.com/donadigo/appeditor): Edit application entries in the application menu.
