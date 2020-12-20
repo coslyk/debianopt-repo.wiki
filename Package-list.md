@@ -28,11 +28,9 @@
 ### Internet
  * [easyssh](https://github.com/muriloventuroso/easyssh): The SSH connection manager to make your life easier.
  * [motrix](https://motrix.app/): A full-featured download manager.
- * [picgo](https://github.com/Molunerfinn/PicGo): A simple & beautiful tool for pictures uploading.
  * [qv2ray](https://qv2ray.github.io/): A cross-platform v2ray graphical frontend written in Qt.
  * [vocal](https://github.com/needle-and-thread/vocal): A powerful, beautiful, and simple podcast client for the modern free desktop.
  * [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop): Streaming torrent app for Mac, Windows, and Linux.
- * [zy-player](http://zyplayer.fun/): Watch Internet videos in one place.
 
 ### Music
  * [chord](https://github.com/PeterDing/chord): A Modern Music Player supporting multiple music websites.
@@ -43,21 +41,17 @@
  * [givemelyrics](https://github.com/muriloventuroso/givemelyrics): See the lyrics of the song that is playing, from any application.
  * [iease-music](https://github.com/trazyn/ieaseMusic): Client for Netease Cloud Music.
  * [listen1](http://listen1.github.io/listen1/): One for all free music in China.
- * [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop): Music player based on Electron + Vue.
  * [melody](http://anufrij.org/melody/): Music Player and Manager for local Music Files.
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
- * [petal](https://ilime.github.io/Petal/): Douban.FM Client With Extra.
 
 ### Office
  * [apostrophe](https://somas.pages.gitlab.gnome.org/apostrophe/): A clean and intuitive Markdown editor.
  * [go-for-it](https://github.com/mank319/Go-For-It): A stylish to-do list with built-in productivity timer.
- * [gridea](https://github.com/getgridea/gridea): A static blog writing client.
  * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
  * [qownnotes](https://www.qownnotes.org/): A plain-text file notepad and todo-list manager with markdown support and Nextcloud / ownCloud integration. 
  * [quilter](https://github.com/lainsce/quilter): A lightweight markdown editor. Focus on your writing.
  * [setzer](https://www.cvfosammmm.org/setzer/): Write LaTeX documents with an easy to use yet full-featured editor.
- * [simplenote](https://simplenote.com/): A Simplenote React client packaged in Electron.
  * [trelby](https://www.trelby.org/): The free, multiplatform, feature-rich screenwriting program.
  * [vnote](https://tamlok.gitee.io/vnote): A note-taking application that knows programmers and Markdown better.
  * [wiznote](https://www.wiz.cn/wiznote-linux.html): Official WizNote client for Linux.
