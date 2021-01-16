@@ -29,6 +29,7 @@
  * [easyssh](https://github.com/muriloventuroso/easyssh): The SSH connection manager to make your life easier.
  * [motrix](https://motrix.app/): A full-featured download manager.
  * [qv2ray](https://qv2ray.github.io/): A cross-platform v2ray graphical frontend written in Qt.
+ * [remotely](https://gitlab.gnome.org/World/Remotely): A simple VNC viewer.
  * [vocal](https://github.com/needle-and-thread/vocal): A powerful, beautiful, and simple podcast client for the modern free desktop.
  * [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop): Streaming torrent app for Mac, Windows, and Linux.
 
