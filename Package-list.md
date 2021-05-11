@@ -1,4 +1,6 @@
 ### Development
+ * [electron](https://github.com/electron/electron): Build cross-platform desktop apps with JavaScript, HTML, and CSS (Runtime).
+ * [netron](https://github.com/lutzroeder/netron): Visualizer for neural network, deep learning and machine learning models.
  * [textadept](https://foicica.com/textadept/): A fast, minimalist, and remarkably extensible cross-platform text editor.
  * [wxformbuilder](https://github.com/wxFormBuilder/wxFormBuilder): RAD tool for wxWidgets GUI design.
 
@@ -12,22 +14,30 @@
 
 ### Graphics
  * [colorpicker](https://github.com/RonnyDo/ColorPicker): A color picker.
+ * [draw.io](https://github.com/jgraph/drawio-desktop): Official Desktop client of [draw.io]
 
 ### Internet
+ * [motrix](https://motrix.app/): A full-featured download manager.
  * [qv2ray](https://qv2ray.github.io/): A cross-platform v2ray graphical frontend written in Qt.
  * [remotely](https://gitlab.gnome.org/World/Remotely): A simple VNC viewer.
  * [vocal](https://github.com/needle-and-thread/vocal): A powerful, beautiful, and simple podcast client for the modern free desktop.
+ * [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop): Streaming torrent app for Mac, Windows, and Linux.
 
 ### Music
+ * [chord](https://github.com/PeterDing/chord): A Modern Music Player supporting multiple music websites.
+ * [cocomusic](https://github.com/xtuJSer/CoCoMusic): QQ Music client for linux built by electron and vue.
  * [feeluown](https://feeluown.readthedocs.io/en/latest/): A user-friendly music player, supporting Netease and Xiami.
  * [flacon](https://flacon.github.io/): An open source audio file encoder.
+ * [electron-netease-cloud-music](https://github.com/Rocket1184/electron-netease-cloud-music): UNOFFICIAL client for music.163.com.
  * [givemelyrics](https://github.com/muriloventuroso/givemelyrics): See the lyrics of the song that is playing, from any application.
+ * [listen1](http://listen1.github.io/listen1/): One for all free music in China.
  * [melody](http://anufrij.org/melody/): Music Player and Manager for local Music Files.
  * [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk): Client for Netease Cloud Music.
 
 ### Office
  * [apostrophe](https://somas.pages.gitlab.gnome.org/apostrophe/): A clean and intuitive Markdown editor.
  * [go-for-it](https://github.com/mank319/Go-For-It): A stylish to-do list with built-in productivity timer.
+ * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
  * [qownnotes](https://www.qownnotes.org/): A plain-text file notepad and todo-list manager with markdown support and Nextcloud / ownCloud integration. 
  * [trelby](https://www.trelby.org/): The free, multiplatform, feature-rich screenwriting program.
@@ -54,10 +64,12 @@
  * [alohomora](https://github.com/z0o0p/alohomora): An easy-to-use password manager.
  * [bingle](https://coslyk.github.io/bingle): A simple wallpaper downloader that can download images from Bing etc.
  * [fondo](https://github.com/calo001/fondo): Wallpaper App for Linux.
+ * [komorebi](https://github.com/Komorebi-Fork/komorebi): Animated Wallpapers for Linux.
  * [winetricks-zh](https://github.com/hillwoodroc/winetricks-zh): A windows applications setup wizard for Chinese wine users.
 
 ### Video
  * [ciano](https://robertsanseries.github.io/ciano): A multimedia converter for all the format you need.
+ * [lossless-cut](https://github.com/mifi/lossless-cut): Save space by quickly and losslessly trimming video and audio files.
  * [gifup](https://github.com/bharatkalluri/gifup): Create GIFs from video files.
  * [moonplayer](https://coslyk.github.io/moonplayer): Online video client for Linux supporting Youtube, Bilibili etc.
  * [vidbox](https://coslyk.github.io/vidbox.html): a tiny video toolbox that allows you to split, merge videos and so on.
