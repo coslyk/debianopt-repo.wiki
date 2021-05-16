@@ -2,6 +2,7 @@
  * [electron](https://github.com/electron/electron): Build cross-platform desktop apps with JavaScript, HTML, and CSS (Runtime).
  * [netron](https://github.com/lutzroeder/netron): Visualizer for neural network, deep learning and machine learning models.
  * [textadept](https://foicica.com/textadept/): A fast, minimalist, and remarkably extensible cross-platform text editor.
+ * [vala-language-server](https://github.com/Prince781/vala-language-server): Code Intelligence for Vala & Genie.
  * [wxformbuilder](https://github.com/wxFormBuilder/wxFormBuilder): RAD tool for wxWidgets GUI design.
 
 ### Finance
@@ -39,6 +40,7 @@
  * [go-for-it](https://github.com/mank319/Go-For-It): A stylish to-do list with built-in productivity timer.
  * [marktext](https://marktext.app/): A simple and elegant markdown editor.
  * [notes-up](https://github.com/Philip-Scott/Notes-up): Markdown notes editor & manager.
+ * [p3x-onenote](https://www.corifeus.com/onenote): A Linux compatible version of OneNote.
  * [qownnotes](https://www.qownnotes.org/): A plain-text file notepad and todo-list manager with markdown support and Nextcloud / ownCloud integration. 
  * [trelby](https://www.trelby.org/): The free, multiplatform, feature-rich screenwriting program.
  * [vnote](https://tamlok.gitee.io/vnote): A note-taking application that knows programmers and Markdown better.
