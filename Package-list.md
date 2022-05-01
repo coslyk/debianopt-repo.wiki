@@ -26,7 +26,6 @@
 
 ### Music
  * [chord](https://github.com/PeterDing/chord): A Modern Music Player supporting multiple music websites.
- * [cocomusic](https://github.com/xtuJSer/CoCoMusic): QQ Music client for linux built by electron and vue.
  * [feeluown](https://feeluown.readthedocs.io/en/latest/): A user-friendly music player, supporting Netease and Xiami.
  * [flacon](https://flacon.github.io/): An open source audio file encoder.
  * [electron-netease-cloud-music](https://github.com/Rocket1184/electron-netease-cloud-music): UNOFFICIAL client for music.163.com.
@@ -54,9 +53,6 @@
 
 ### Science
  * [nasc](http://parnold-x.github.io/nasc/): Do maths like a normal person.
-
-### Social
- * [freechat](https://github.com/eNkru/freechat): A Wechat client for macOS and Linux.
 
 ### System tools
  * [appeditor](https://github.com/donadigo/appeditor): Edit application entries in the application menu.
